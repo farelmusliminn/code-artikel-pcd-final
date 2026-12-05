@@ -115,6 +115,4 @@ pip install -r requirements.txt
 * **Maulina Putri Andinha,**
   **Farel Muslimin,**
   **Muh. Tata Ramadhan,**
-  **Muhammad Fadhlullah Khalilullah Taqwal Qulub,**
-  **Dyah Dharma Andayani**
   Universitas Negeri Makassar
